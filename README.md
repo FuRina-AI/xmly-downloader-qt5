@@ -1,4 +1,5 @@
 # 请不要登陆账号并下载VIP/付费专辑，否则将会被永久封禁！
+> Fork from https://gitcode.com/gh_mirrors/xm/xmly-downloader-qt5
 
 <p align="center">
 <img src="http://blog.xmcdn.com/wp-content/uploads/2014/04/%E8%A7%84%E8%8C%831.png">
